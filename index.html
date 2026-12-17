@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09080d">
+  <meta name="description" content="Bhagyashri — B.Tech Computer Science Engineering student specializing in Cloud Computing, full-stack development, and problem-solving.">
+  <meta property="og:title" content="Bhagyashri | Developer Portfolio">
+  <meta property="og:description" content="Computer Science Engineering student exploring cloud computing and full-stack development.">
+  <meta property="og:type" content="website">
+  <title>Bhagyashri | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Bhagyashri home"><span class="brand-mark">B<span>.</span></span><span class="brand-name">bhagyashri<span class="brand-dot">/</span>dev</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#experience">Experience</a>
+        <a class="nav-contact" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-content reveal">
+          <p class="eyebrow"><span class="status-dot"></span> OPEN TO OPPORTUNITIES</p>
+          <p class="hero-greeting">Hello, I’m</p>
+          <h1 id="hero-title">Bhagyashri<span class="accent">.</span></h1>
+          <h2 class="hero-role">Computer Science Engineering Student <span class="role-divider">/</span><br><span class="role-accent">Cloud Computing</span></h2>
+          <p class="hero-copy">I’m a B.Tech CSE student who loves turning thoughtful ideas into useful digital experiences. Exploring full-stack development, cloud technologies, and the problems worth solving.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="#resume" data-placeholder-link="resume">Download résumé <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-socials" aria-label="Social profiles">
+            <a href="#contact" data-placeholder-link="GitHub" aria-label="Add GitHub profile URL">GitHub <span aria-hidden="true">↗</span></a>
+            <span class="social-separator" aria-hidden="true"></span>
+            <a href="#contact" data-placeholder-link="LinkedIn" aria-label="Add LinkedIn profile URL">LinkedIn <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="hero-visual reveal" aria-label="Decorative cloud computing illustration">
+          <div class="visual-orbit orbit-one"></div>
+          <div class="visual-orbit orbit-two"></div>
+          <div class="visual-core"><span class="core-bracket">&lt;</span><span class="core-slash">/</span><span class="core-bracket">&gt;</span></div>
+          <div class="float-card float-card-top"><span class="mini-icon">⌘</span><span><small>BUILDING WITH</small><strong>Curiosity &amp; code</strong></span></div>
+          <div class="float-card float-card-bottom"><span class="cloud-icon" aria-hidden="true">☁</span><span><small>FOCUS AREA</small><strong>Cloud computing</strong></span></div>
+          <span class="spark spark-one" aria-hidden="true">✳</span><span class="spark spark-two" aria-hidden="true">✦</span>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about"><span class="scroll-line"></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">01 / A LITTLE ABOUT ME</p><h2 id="about-title">Curious by nature.<br><span class="muted-heading">Builder by choice.</span></h2></div>
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="lead-copy">I’m a Computer Science Engineering student interested in how great software gets built—from a thoughtful interface all the way to reliable cloud infrastructure.</p>
+            <p>My interests span full-stack development, cloud computing, and problem-solving. I enjoy learning by making things, collaborating with others, and finding practical ways to turn complex challenges into clear, useful solutions.</p>
+            <p>This portfolio is a snapshot of what I’m exploring and building. I’m always open to learning, meaningful collaboration, and new opportunities.</p>
+            <a class="text-link" href="#contact">A project in mind? Let’s connect <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="education-card glass-card reveal">
+            <div class="card-topline"><span class="card-icon" aria-hidden="true">✳</span><span class="card-label">EDUCATION</span></div>
+            <h3>B.Tech, Computer Science<br>Engineering</h3>
+            <p class="education-detail">Institution name <span>— RV UNIVERSITY</span></p>
+            <div class="card-rule"></div>
+            <div class="education-meta"><span>Specialization</span><strong>Cloud Computing</strong></div>
+            <div class="education-meta"><span>Duration</span><strong>2024-2028</strong></div>
+            <span class="card-watermark" aria-hidden="true">B.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading centered reveal"><p class="eyebrow">02 / MY TOOLKIT</p><h2 id="skills-title">Tools I use to <span class="accent">make things.</span></h2><p class="section-intro">A growing set of technologies I use to explore, build, and bring ideas to life.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card glass-card reveal"><span class="skill-number">01</span><h3>Programming</h3><div class="skill-tags"><span>JavaScript</span><span>Python</span><span>Java</span></div></article>
+          <article class="skill-card glass-card reveal"><span class="skill-number">02</span><h3>Frontend</h3><div class="skill-tags"><span>HTML</span><span>CSS</span><span>React</span></div></article>
+          <article class="skill-card glass-card reveal"><span class="skill-number">03</span><h3>Backend</h3><div class="skill-tags"><span>Node.js</span><span>Express.js</span><span>FastAPI</span></div></article>
+          <article class="skill-card glass-card reveal"><span class="skill-number">04</span><h3>Cloud</h3><div class="skill-tags"><span>AWS</span><span>S3</span><span>EC2</span><span>Lambda</span><span>API Gateway</span><span>CloudWatch</span></div></article>
+          <article class="skill-card glass-card reveal"><span class="skill-number">05</span><h3>Tools</h3><div class="skill-tags"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Docker</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading projects-heading reveal"><div><p class="eyebrow">03 / SELECTED WORK</p><h2 id="projects-title">Ideas, meet <span class="accent">implementation.</span></h2></div><p class="section-intro">A few projects I’ve worked on and the problems that inspired them.</p></div>
+        <div class="projects-grid">
+          <article class="project-card project-featured glass-card reveal">
+            <div class="project-art art-campusnav" aria-hidden="true"><span class="map-route"></span><span class="map-pin pin-one">●</span><span class="map-pin pin-two">●</span><span class="map-grid"></span><span class="art-caption">CAMPUS / WAYFINDING</span></div>
+            <div class="project-body"><div class="project-heading-row"><span class="project-index">01 — CAMPUSNAV</span><a class="project-arrow" href="#contact" data-placeholder-link="CampusNav GitHub repository" aria-label="Add CampusNav repository URL">↗</a></div><h3>Find your way around campus.</h3><p>A campus navigation system designed to make finding places across campus easier, with AWS integration.</p><div class="project-tags"><span>Cloud</span><span>AWS</span><span>Navigation</span></div><div class="project-links"><a href="#contact" data-placeholder-link="CampusNav GitHub repository">GitHub <span>↗</span></a><a href="#contact" data-placeholder-link="CampusNav live demo">Live demo <span>↗</span></a></div></div>
+          </article>
+          <article class="project-card glass-card reveal">
+            <div class="project-art art-connect" aria-hidden="true"><span class="connect-node node-a">✳</span><span class="connect-node node-b">✳</span><span class="connect-node node-c">✳</span><span class="connect-link link-a"></span><span class="connect-link link-b"></span><span class="art-caption">CAMPUS / COMMUNITY</span></div>
+            <div class="project-body"><div class="project-heading-row"><span class="project-index">02 — CAMPUSCONNECT</span><a class="project-arrow" href="#contact" data-placeholder-link="CampusConnect GitHub repository" aria-label="Add CampusConnect repository URL">↗</a></div><h3>Make student collaboration easier.</h3><p>A student collaboration platform built to help campus communities connect, using AWS Amplify Gen 2.</p><div class="project-tags"><span>AWS Amplify Gen 2</span><span>Collaboration</span></div><div class="project-links"><a href="#contact" data-placeholder-link="CampusConnect GitHub repository">GitHub <span>↗</span></a><a href="#contact" data-placeholder-link="CampusConnect live demo">Live demo <span>↗</span></a></div></div>
+          </article>
+          <article class="project-card glass-card reveal">
+            <div class="project-art art-offline" aria-hidden="true"><span class="offline-ring"></span><span class="offline-center">OFF<br>LINE</span><span class="offline-dot dot-a"></span><span class="offline-dot dot-b"></span><span class="offline-dot dot-c"></span><span class="art-caption">CAMPUS / RESOURCES</span></div>
+            <div class="project-body"><div class="project-heading-row"><span class="project-index">03 — OFFLINE CAMPUS</span><a class="project-arrow" href="#contact" data-placeholder-link="Offline Campus GitHub repository" aria-label="Add Offline Campus repository URL">↗</a></div><h3>Share knowledge, even offline.</h3><p>An offline-first distributed system for sharing campus resources without relying on continuous connectivity.</p><div class="project-tags"><span>Offline-first</span><span>Distributed systems</span></div><div class="project-links"><a href="#contact" data-placeholder-link="Offline Campus GitHub repository">GitHub <span>↗</span></a></div></div>
+          </article>
+          <article class="project-card glass-card reveal">
+            <div class="project-art art-hospital" aria-hidden="true"><span class="hospital-cross">+</span><span class="hospital-line"></span><span class="hospital-pulse"></span><span class="art-caption">HEALTHCARE / MANAGEMENT</span></div>
+            <div class="project-body"><div class="project-heading-row"><span class="project-index">04 — HOSPITAL MANAGEMENT</span><a class="project-arrow" href="#contact" data-placeholder-link="Hospital Management System GitHub repository" aria-label="Add Hospital Management System repository URL">↗</a></div><h3>Organize essential workflows.</h3><p>A full-stack management application focused on making hospital workflows and information easier to manage.</p><div class="project-tags"><span>Full stack</span><span>Management</span></div><div class="project-links"><a href="#contact" data-placeholder-link="Hospital Management System GitHub repository">GitHub <span>↗</span></a></div></div>
+          </article>
+          <article class="project-card glass-card reveal">
+            <div class="project-art art-interview" aria-hidden="true"><span class="interview-window"><i></i><i></i><i></i><b>&lt; / &gt;</b></span><span class="interview-spark">✦</span><span class="art-caption">CAREER / PRACTICE</span></div>
+            <div class="project-body"><div class="project-heading-row"><span class="project-index">05 — INTERVIEW PREP</span><a class="project-arrow" href="#contact" data-placeholder-link="Interview Preparation System GitHub repository" aria-label="Add Interview Preparation System repository URL">↗</a></div><h3>Practice with purpose.</h3><p>An interview preparation system to support structured practice and help learners prepare for technical interviews.</p><div class="project-tags"><span>Learning</span><span>Interview preparation</span></div><div class="project-links"><a href="#contact" data-placeholder-link="Interview Preparation System GitHub repository">GitHub <span>↗</span></a></div></div>
+          </article>
+        </div>
+        <p class="projects-note">Project links are placeholders—add your repository and demo URLs before publishing.</p>
+      </div>
+    </section>
+
+    <section class="section experience-section" id="experience" aria-labelledby="experience-title">
+      <div class="container experience-layout">
+        <div class="section-heading experience-intro reveal"><p class="eyebrow">04 / WHERE I’VE LEARNED</p><h2 id="experience-title">Learning through <span class="accent">experience.</span></h2><p class="section-intro">Internships that have helped shape my perspective and grow my skills. Add your role, dates, and a short description for each.</p></div>
+       
+<div class="timeline">
+
+  <!-- SkillCraft Technology -->
+  <article class="timeline-item reveal">
+    <span class="timeline-marker"></span>
+    <div class="timeline-top">
+      <span class="timeline-company">SkillCraft Technology</span>
+      <span class="timeline-period">Aug 2026 - Sep 2026</span>
+    </div>
+    <h3>Web Development Intern</h3>
+    <p>
+      Developed responsive web pages using HTML, CSS and JavaScript
+      based on project requirements. Debugged front-end issues and
+      used Git for version control while building user-friendly interfaces.
+    </p>
+    <div class="experience-tags">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>Git</span>
+    </div>
+  </article>
+
+  <!-- Oasis Infobyte -->
+  <article class="timeline-item reveal">
+    <span class="timeline-marker"></span>
+    <div class="timeline-top">
+      <span class="timeline-company">Oasis Infobyte</span>
+      <span class="timeline-period">Aug 2026 - Sep 2026</span>
+    </div>
+    <h3>Web Development and Designing Intern</h3>
+    <p>
+      Built responsive web projects using HTML, CSS and JavaScript,
+      including landing pages, portfolio websites and interactive
+      web applications. Implemented responsive layouts and interactive
+      features through debugging and project-based problem solving.
+    </p>
+    <div class="experience-tags">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>Responsive Design</span>
+    </div>
+  </article>
+
+  <!-- NoviTech -->
+  <article class="timeline-item reveal">
+    <span class="timeline-marker"></span>
+    <div class="timeline-top">
+      <span class="timeline-company">NoviTech R&D Private Limited</span>
+      <span class="timeline-period">Oct 2025 - Nov 2025</span>
+    </div>
+    <h3>Full Stack Development Intern</h3>
+    <p>
+      Built responsive web pages using HTML, CSS and JavaScript.
+      Gained practical experience in front-end and back-end development.
+    </p>
+    <div class="experience-tags">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>Full Stack</span>
+    </div>
+  </article>
+
+  <!-- Intern Infobyte -->
+  <article class="timeline-item reveal">
+    <span class="timeline-marker"></span>
+    <div class="timeline-top">
+      <div class="timeline-company-with-logo">
+        
+        <span class="timeline-company">Intern Infobyte</span>
+      </div>
+      <span class="timeline-period">Sep 2026 - Oct 2026</span>
+    </div>
+    <h3>Cloud Computing Intern</h3>
+    <p>
+      Selected for a 4-week Virtual Internship in Cloud Computing
+      at Intern Infobyte. Focused on gaining practical experience
+      and strengthening technical skills in cloud computing.
+    </p>
+    <div class="experience-tags">
+      <span>Cloud Computing</span>
+      <span>Amazon Web Services (AWS)</span>
+    </div>
+  </article>
+
+</div>
+
+      </div>
+    </section>
+
+   
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-layout">
+        <div class="contact-copy reveal"><p class="eyebrow">05 / LET’S CONNECT</p><h2 id="contact-title">Have something<br>in <span class="accent">mind?</span></h2><p>I’m always happy to connect about projects, opportunities, or ideas worth exploring. Send a note and let’s start a conversation.</p>
+          <div class="contact-details">
+            <a href="#contact" data-placeholder-link="email address"><span class="contact-detail-icon" aria-hidden="true">✉</span><span><small>EMAIL</small><strong>bhagyashrigunaga@gmail.com</strong></span><span class="contact-external" aria-hidden="true">↗</span></a>
+            <a href="#contact" data-placeholder-link="LinkedIn profile"><span class="contact-detail-icon" aria-hidden="true">in</span><span><small>LINKEDIN</small><strong>www.linkedin.com/in/bhagyashri-laxmikant-gunaga-41b927378</strong></span><span class="contact-external" aria-hidden="true">↗</span></a>
+            <a href="#contact" data-placeholder-link="GitHub profile"><span class="contact-detail-icon" aria-hidden="true">⌘</span><span><small>GITHUB</small><strong>github.com/bhagyashrigunaga</strong></span><span class="contact-external" aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+       
+<form class="contact-form glass-card reveal" id="contact-form" novalidate>
+
+  <h3>Send a message</h3>
+
+  <p class="form-intro">
+    Fields marked with <span aria-hidden="true">*</span> are required.
+  </p>
+
+  <div class="form-field">
+    <label for="name">
+      Your name <span aria-hidden="true">*</span>
+    </label>
+    <input
+      id="name"
+      name="name"
+      type="text"
+      autocomplete="name"
+      placeholder="How should I address you?"
+      required
+      minlength="2"
+    />
+    <span class="field-error" id="name-error"></span>
+  </div>
+
+  <div class="form-field">
+    <label for="email">
+      Email address <span aria-hidden="true">*</span>
+    </label>
+    <input
+      id="email"
+      name="email"
+      type="email"
+      autocomplete="email"
+      placeholder="you@example.com"
+      required
+    />
+    <span class="field-error" id="email-error"></span>
+  </div>
+
+  <div class="form-field">
+    <label for="message">
+      Your message <span aria-hidden="true">*</span>
+    </label>
+    <textarea
+      id="message"
+      name="message"
+      rows="4"
+      placeholder="Tell me a little about it..."
+      required
+      minlength="10"
+    ></textarea>
+    <span class="field-error" id="message-error"></span>
+  </div>
+
+  <button class="button button-primary submit-button" type="submit">
+    Send Message <span aria-hidden="true">↗</span>
+  </button>
+
+  <p
+    class="form-status"
+    id="form-status"
+    aria-live="polite"
+    role="status"
+  ></p>
+
+  <p class="form-note">
+    Thank you for reaching out. I'll get back to you soon!
+  </p>
+
+</form>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark">B<span>.</span></span><span class="brand-name">bhagyashri<span class="brand-dot">/</span>dev</span></a><p>Designed &amp; built with curiosity<span class="footer-heart"> ♥</span></p><a class="back-top-link" href="#home">Back to top ↑</a><p class="footer-copyright">© <span id="current-year"></span> Bhagyashri</p></div>
+  </footer>
+  <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
+</body>
+</html>
